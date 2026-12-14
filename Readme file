@@ -1,0 +1,49 @@
+🌱 AgriMind – Smart Agriculture Platform
+
+AgriMind is a machine learning-based smart agriculture platform designed to help farmers make better crop selection decisions using agricultural data.
+
+🎯 Project Objective
+
+To develop an intelligent crop prediction system that supports farmers in selecting suitable crops based on relevant agricultural parameters.
+
+🧠 Technologies Used
+
+- Python
+- Machine Learning
+- Pandas
+- NumPy
+- Scikit-learn
+- Jupyter Notebook
+
+📂 Project Files
+
+- "AgriMind_Python.ipynb" – Model development and training.
+- "agrimind_crop_model.pkl" – Trained machine learning model.
+
+⚙️ Current Progress
+
+- [x] Dataset preparation and model training
+- [x] Model saved as a Pickle file
+- [x] Notebook uploaded to GitHub
+- [x] Trained model uploaded to GitHub
+- [ ] Backend development
+- [ ] Frontend development
+- [ ] API integration
+- [ ] Complete application testing
+
+🚀 Future Development
+
+- Farmer-friendly user interface
+- Backend integration
+- Agricultural data API integration
+- Real-time crop prediction
+
+👩‍💻 Developer
+
+Pratibha Dhage
+
+GitHub: "Pratibha2126" (https://github.com/Pratibha2126)
+
+---
+
+AgriMind – Building smarter agriculture through AI and Machine Learning.
