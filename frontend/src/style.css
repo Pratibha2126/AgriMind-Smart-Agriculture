@@ -1,0 +1,150 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f7f0;
+  color: #183b29;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  background: #176b45;
+  color: white;
+  padding: 25px 8%;
+}
+
+.header h1 {
+  font-size: 30px;
+  margin-bottom: 6px;
+}
+
+.header p {
+  color: #d8f3df;
+}
+
+.container {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.welcome {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.welcome h2 {
+  font-size: 30px;
+  color: #176b45;
+  margin-bottom: 12px;
+}
+
+.welcome p {
+  color: #607568;
+  line-height: 1.6;
+}
+
+.prediction-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.prediction-card h2 {
+  color: #176b45;
+  margin-bottom: 10px;
+}
+
+.prediction-card > p {
+  color: #718078;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbdccf;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #176b45;
+  box-shadow: 0 0 0 2px #d8f3df;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: #176b45;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #105536;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.result {
+  margin-top: 25px;
+  padding: 20px;
+  background: #e5f5e9;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.result h3 {
+  color: #176b45;
+  margin-bottom: 10px;
+}
+
+.result p {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #718078;
+}
+
+@media (max-width: 600px) {
+  .prediction-card {
+    padding: 20px;
+  }
+
+  .welcome h2 {
+    font-size: 24px;
+  }
+}
